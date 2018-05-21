@@ -15,7 +15,7 @@ In ZigBee, there are three different types of devices: end device, router, and c
 | **CC2530 with RFX2401** | Serial connected Zigbee sniffer based on CC2530 with RFX2401 RF frontend and external antenna. A more expensive option with increased range and higher sensitivity. More difficult to connect unless paired with serial-USB | [Firmware](https://github.com/kirovilya/files/blob/master/CC2530ZNP-Test_for_CC2591.hex) | Image |
 
 ### Unsupported Devices
-* **CC2531 with any RF front end (CC2591 or RFX2401)**
+* **CC2531 with any RF front end (CC2591 or RFX2401)** Not tested hence cannot be indicated as supported
 
 ## Zigbee Router
 
