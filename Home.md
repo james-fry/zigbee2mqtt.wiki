@@ -2,7 +2,10 @@
 
 Ongoing discussion here: https://github.com/Koenkk/zigbee2mqtt/issues/52
 
-## Supported Devices
+## Zigbee Coordinator
+In ZigBee, there are three different types of devices: end device, router, and coordinator. The key difference between these is that an end device can not route traffic, routers can route traffic, and the coordinator, in addition to routing traffic, is responsible for forming the network in the first place. Every network must have one and only one coordinator.
+
+### Supported Devices
 
 | Device| Description | Firmware | Example |
 | --- | --- | --- | --- |
@@ -11,5 +14,11 @@ Ongoing discussion here: https://github.com/Koenkk/zigbee2mqtt/issues/52
 | **CC2530 + CC2591** | Serial connected Zigbee sniffer based on CC2530 with CC2591 RF frontend and external antenna. A more expensive option with increased range and higher sensitivity. More difficult to connect unless paired with serial-USB |  [Firmware](https://github.com/kirovilya/files/blob/master/CC2530ZNP-Test_for_CC2591.hex) |![CC2530 + CC2591](http://img.dxcdn.com/productimages/sku_429601_4.jpg)|
 | **CC2530 with RFX2401** | Serial connected Zigbee sniffer based on CC2530 with RFX2401 RF frontend and external antenna. A more expensive option with increased range and higher sensitivity. More difficult to connect unless paired with serial-USB | [Firmware](https://github.com/kirovilya/files/blob/master/CC2530ZNP-Test_for_CC2591.hex) | Image |
 
-## Unsupported Devices
+### Unsupported Devices
 * **CC2531 with any RF front end (CC2591 or RFX2401)**
+
+## Zigbee Router
+
+Zigbee routers can increase the size/distance of the mesh network, acting as repeaters.
+Currently no devices are supported the in role of router as a generic firmware is not available.
+
